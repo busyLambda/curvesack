@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\IamNotMakingAnAccoun\\source\\repos\\curvesack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC3881A-1C9A-41A1-8B59-06E7A859CF88}|curvesack\\curvesack.csproj|c:\\users\\iamnotmakinganaccoun\\source\\repos\\curvesack\\curvesack\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC3881A-1C9A-41A1-8B59-06E7A859CF88}|curvesack\\curvesack.csproj|solutionrelative:curvesack\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC3881A-1C9A-41A1-8B59-06E7A859CF88}|curvesack\\curvesack.csproj|c:\\users\\iamnotmakinganaccoun\\source\\repos\\curvesack\\curvesack\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EAC3881A-1C9A-41A1-8B59-06E7A859CF88}|curvesack\\curvesack.csproj|solutionrelative:curvesack\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\IamNotMakingAnAccoun\\source\\repos\\curvesack\\curvesack\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "curvesack\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\IamNotMakingAnAccoun\\source\\repos\\curvesack\\curvesack\\MainWindow.xaml",
+              "RelativeToolTip": "curvesack\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T06:44:31.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\IamNotMakingAnAccoun\\source\\repos\\curvesack\\curvesack\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "curvesack\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\IamNotMakingAnAccoun\\source\\repos\\curvesack\\curvesack\\MainWindow.xaml.cs",
+              "RelativeToolTip": "curvesack\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAmwIoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:44:28.191Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
